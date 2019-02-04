@@ -1,1 +1,1 @@
-Welcome to the mvc-design-pattern wiki!
+此工程主要介绍MVC设计模式
